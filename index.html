@@ -1,358 +1,345 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="utf-8"/>
-    <link rel="icon" type="image/png" href="assets/img/favicon.ico">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
-
-    <title>EA - Job profile </title>
-    <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport'/>
-
-    <link href="assets/css/bootstrap.css" rel="stylesheet"/>
-    <link href="assets/css/rubick.css" rel="stylesheet"/>
-
-    <!--     Fonts and icons     -->
-    <link href="assets/css/font-awesome.min.css" rel="stylesheet">
-    <link href='assets/css/cssFile.css' rel='stylesheet' type='text/css'>
-    <link href="assets/css/fonts/pe-icon-7-stroke.css" rel="stylesheet">
-    <link href="assets/css/fonts/Rubik-Fonts.css" rel="stylesheet"/>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portafolio profesional de Edison Andrade, Backend Engineer especializado en cloud, microservicios y APIs escalables.">
+    <meta name="theme-color" content="#0b1220">
+    <title>Edison Andrade | Backend Engineer</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/css/cssFile.css">
 </head>
+<body>
+<a id="skip-link" class="skip-link" href="#contenido">Saltar al contenido</a>
 
-<body class="landing-page">
-
-<div class="loading ">
-    <div class="loading-container">
-        <p>Just a sec...</p>
-        <img class="loader"
-             src="./assets/img/template/rubik.svg"
-        alt="Loading animation"/>
-    </div>
-</div>
-
-<nav class="navbar navbar-default navbar-transparent navbar-fixed-top navbar-burger"
-     role="navigation">
-    <div class="container">
-        <div class="navbar-header">
-            <button id="menu-toggle"
-                    type="button"
-                    class="navbar-toggle"
-                    data-toggle="collapse"
-                    data-target="#example">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar bar1"></span>
-                <span class="icon-bar bar2"></span>
-                <span class="icon-bar bar3"></span>
+<header class="site-header">
+    <div class="container navigation">
+        <a class="brand" href="#inicio" aria-label="Inicio">
+            <img class="brand-photo" src="assets/img/profile/edison-andrade.webp" width="42" height="42" alt="Edison Andrade">
+            <span>Edison Andrade</span>
+        </a>
+        <div class="header-controls">
+            <div class="language-switcher" aria-label="Selector de idioma">
+                <button class="language-button is-active" type="button" data-language="es" aria-pressed="true">ES</button>
+                <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
+            </div>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+                <span class="sr-only" id="menu-label">Abrir menú</span>
+            <i class="fa fa-bars" aria-hidden="true"></i>
             </button>
-            <a href="https://eandradep.github.io/"
-               class="navbar-brand">
-                EA
-            </a>
         </div>
-
-        <div class="collapse navbar-collapse">
-            <ul class="nav navbar-nav navbar-right navbar-uppercase">
-                <li class="social-links">
-                    <a href="https://www.facebook.com/edison.andrade.31/">
-                        <i class="fa fa-facebook"></i>
-                    </a>
-
-                    <a href="https://www.instagram.com/andrade.edison/">
-                        <i class="fa fa-instagram"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/edison-bladimir-andrade-prieto-928477168/">
-                        <i class="fa fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/eandradep">
-                        <i class="fa fa-github"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="" data-scroll="true" data-id="#whoWeAre1">
-                        Academic Preparation
-                    </a>
-                </li>
-                <li>
-                    <a href="" data-scroll="true" data-id="#workflow1">
-                        Workflow
-                    </a>
-                </li>
-            </ul>
-        </div>
-        <!-- /.navbar-collapse -->
+        <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+            <a id="nav-profile" href="#perfil">Perfil</a>
+            <a id="nav-experience" href="#experiencia">Experiencia</a>
+            <a id="nav-projects" href="#proyectos">Proyectos</a>
+            <a id="nav-contact" href="#contacto" class="nav-cta">Hablemos</a>
+        </nav>
     </div>
-</nav>
+</header>
 
-<div class="wrapper">
-    <div class="section section-header">
-        <div class="parallax pattern-image">
-            <img src="./assets/img/template/rubik_background.jpg"
-                 alt="background image"/>
-
-            <div class="container">
-                <div class="content">
-
-                    <p><span>by </span>Creative Tim
-                    <p>
-                    <h1>EDISON ANDRADE</h1>
-                    <div class="separator-container">
-                        <div class="separator line-separator">✻</div>
-                    </div>
-                    <h5>BACK END DEVELOPER</h5>
-                </div>
+<main id="contenido">
+    <section id="inicio" class="hero">
+        <div class="hero-orb hero-orb-one"></div>
+        <div class="hero-orb hero-orb-two"></div>
+        <div class="container hero-content">
+            <p class="eyebrow"><span></span><span id="hero-status">Abierto a colaboraciones y nuevos retos</span></p>
+            <h1 id="hero-title">Construyo el <em>backend</em> que hace crecer productos digitales.</h1>
+            <p id="hero-copy" class="hero-copy">Backend Engineer con más de 6 años de experiencia creando APIs, microservicios e infraestructura cloud segura y escalable.</p>
+            <div class="hero-actions">
+                <a id="hero-projects" class="button button-primary" href="#proyectos">Ver proyectos <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+                <a id="hero-contact" class="button button-secondary" href="mailto:eandradep2@gmail.com"><i class="fa fa-envelope-o" aria-hidden="true"></i> Contactarme</a>
+            </div>
+            <div class="hero-meta">
+                <span><i class="fa fa-map-marker" aria-hidden="true"></i> Cuenca, Ecuador</span>
+                <span><i class="fa fa-code" aria-hidden="true"></i> Java · Spring Boot · NestJS</span>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!--    FIRST SECTION, PRESENTATION AND HISTORY-->
-    <div class="section section-we-are-2"
-         id="whoWeAre1">
-        <div class="text-area">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="title add-animation">
-                            <h5 class="text-gray">SHORT STORY</h5>
-                            <h2>Academic Preparation</h2>
-                            <div class="separator-container">
-                                <div class="separator line-separator">✻</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-7 col-md-offset-1">
-                        <div class="description add-animation animation-1">
-                            <p>My academic training began in a humble school called Isaac A. Chico, in this school
-                                they instilled in me values such as respect, solidarity, kindness and friendship.</p>
-                            <p>The school stage was the best, new experiences and new knowledge. At the Sudamericano
-                                school I learned and understood that software development was my favorite hobby.</p>
-                            <p>The Salesian Polytechnic University was chosen so that I could deepen my knowledge
-                                in software engineering, it has been a real challenge to get here, but I hope to
-                                graduate soon from this prestigious university.</p>
-                        </div>
-                    </div>
-                </div>
+    <section id="perfil" class="section intro-section">
+        <div class="container intro-grid">
+            <div>
+                <p id="profile-kicker" class="section-kicker">Perfil profesional</p>
+                <h2 id="profile-title">Arquitectura robusta para ideas que necesitan llegar lejos.</h2>
+            </div>
+            <div class="intro-text">
+                <p id="profile-copy-one">Me especializo en diseñar y desarrollar soluciones backend para entornos empresariales: servicios distribuidos, integraciones, APIs REST/SOAP, infraestructura cloud y plataformas geoespaciales.</p>
+                <p id="profile-copy-two">Combino visión de producto y criterio técnico para convertir necesidades complejas en plataformas confiables, mantenibles y preparadas para escalar.</p>
+                <a id="profile-link" class="text-link" href="https://www.linkedin.com/in/edison-bladimir-andrade-prieto-928477168/" target="_blank" rel="noopener noreferrer">Conocer mi trayectoria en LinkedIn <i class="fa fa-external-link" aria-hidden="true"></i></a>
             </div>
         </div>
+    </section>
+
+    <section class="section capabilities-section">
         <div class="container">
-            <div class="row">
-                <div class="col-md-10 col-md-offset-1 text-center">
-                    <div class="row">
-                        <div class="col-md-4">
-                            <div class="card add-animation animation-1">
-                                <img alt="..."
-                                     class="img-thumbnail"
-                                     src="assets/img/template/isaac.jpeg"
-                                     style="width: 80%"/>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="card add-animation animation-1">
-                                <img alt="..."
-                                     class="img-thumbnail"
-                                     src="assets/img/template/sudamericano.jpg"
-                                     style="width: 80%"/>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="card add-animation animation-1">
-                                <img alt="..."
-                                     class="img-thumbnail"
-                                     src="assets/img/template/ups.jpg"
-                                     style="width: 80%"/>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="section-heading">
+                <p id="capabilities-kicker" class="section-kicker">Qué aporto</p>
+                <h2 id="capabilities-title">De la arquitectura al despliegue.</h2>
+            </div>
+            <div class="capabilities-grid">
+                <article class="capability-card">
+                    <span class="capability-icon"><i class="fa fa-sitemap" aria-hidden="true"></i></span>
+                    <h3 id="capability-one-title">Backend &amp; microservicios</h3>
+                    <p id="capability-one-copy">Servicios desacoplados, APIs REST y arquitecturas orientadas a dominio con Java, Spring Boot, NestJS y Kotlin.</p>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-icon"><i class="fa fa-cloud" aria-hidden="true"></i></span>
+                    <h3 id="capability-two-title">Cloud &amp; DevOps</h3>
+                    <p id="capability-two-copy">Infraestructura en AWS y Google Cloud, contenedores Docker, despliegues y operación de entornos Linux.</p>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-icon"><i class="fa fa-exchange" aria-hidden="true"></i></span>
+                    <h3 id="capability-three-title">Integraciones críticas</h3>
+                    <p id="capability-three-copy">Conexión de plataformas empresariales, autenticación OAuth 2.0, WSO2 y automatización de procesos.</p>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-icon"><i class="fa fa-map-o" aria-hidden="true"></i></span>
+                    <h3 id="capability-four-title">GIS &amp; movilidad</h3>
+                    <p id="capability-four-copy">Plataformas geoespaciales con GeoJSON, datos GTFS y soluciones orientadas al monitoreo de transporte.</p>
+                </article>
             </div>
         </div>
-    </div>
-    <div class="section section-we-are-1">
-        <div class="text-area">
-            <div class="container">
-                <div class="row">
-                    <div class="title add-animation">
-                        <h5 class="text-gray"> BUT... THE STORY IS NOT OVER YET </h5>
-                        <h2>Further training</h2>
-                        <div class="separator-container">
-                            <div class="separator line-separator">✻</div>
-                        </div>
-                        <p>Currently I continue to train online, I have focused more on back end development,
-                            databases and server deployment. The platforms with which I have continued training are
-                            Platzi and Udemy.</p>
-                        <p>... I also need to improve my English :D</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    </section>
+
+    <section id="experiencia" class="section experience-section">
         <div class="container">
-            <div class="row text-center">
-                <div class="col-md-4 col-md-offset-2 ">
-                    <div class="card add-animation animation-1">
-                        <img alt="..."
-                             class=" img-thumbnail"
-                             src="assets/img/template/platzy.jpg"
-                             style="width: 80%"/>
-                    </div>
+            <div class="section-heading split-heading">
+                <div>
+                    <p id="experience-kicker" class="section-kicker">Experiencia</p>
+                    <h2 id="experience-title">Trayectoria construyendo soluciones de alto impacto.</h2>
                 </div>
-                <div class="col-md-4">
-                    <div class="card add-animation animation-2">
-                        <img alt="..."
-                             class=" img-thumbnail"
-                             src="assets/img/template/udemy.png"
-                             style="width: 80%"/>
+                <p id="experience-copy">Experiencia técnica y liderazgo para transformar operaciones de negocio en productos digitales escalables.</p>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div id="kruger-date" class="timeline-date">2023 — Actualidad</div>
+                    <div class="timeline-content">
+                        <p class="company">Kruger Corp <span id="kruger-location">· Remoto</span></p>
+                        <h3 id="kruger-role">Software Developer / Technical Lead</h3>
+                        <p id="kruger-copy">Desarrollo de integraciones empresariales y plataformas basadas en microservicios. Liderazgo técnico para Rimutee ATS y trabajo activo en soluciones para Corporación Favorita, Amdocs, el core de Kruger y Nespresso.</p>
+                        <ul class="detail-list">
+                            <li id="kruger-detail-one">Backend con NestJS y Spring Boot; desarrollo full stack con Java y Angular para proyectos de Nespresso.</li>
+                            <li id="kruger-detail-two">Participación en proyectos para Corporación Favorita, Amdocs y el core de Kruger basado en NestJS.</li>
+                            <li id="kruger-detail-three">Integraciones corporativas con WSO2 Micro Integrator y consumo de servicios REST y SOAP.</li>
+                        </ul>
                     </div>
-                </div>
+                </article>
+                <article class="timeline-item">
+                    <div id="weconnect-date" class="timeline-date">2019 — 2023</div>
+                    <div class="timeline-content">
+                        <p class="company">WeConnect Corp <span id="weconnect-location">· Ecuador</span></p>
+                        <h3 id="weconnect-role">Backend Developer &amp; Cloud Infrastructure Engineer</h3>
+                        <p id="weconnect-copy">Diseño y operación de servicios cloud, bases de datos y plataformas de movilidad, geolocalización y facturación electrónica.</p>
+                        <ul class="detail-list">
+                            <li id="weconnect-detail-one">Administración de GCP, AWS, servidores Linux y bases de datos PostgreSQL, MySQL y SQL Server.</li>
+                            <li id="weconnect-detail-two">Participación en MiBuseta, plataformas GTFS/GTFS Realtime y soluciones GIS basadas en GeoJSON.</li>
+                            <li id="weconnect-detail-three">Diseño y despliegue de plataformas GTFS para las ciudades de Latacunga y Esmeraldas.</li>
+                            <li id="weconnect-detail-four">Prototipo Parqueate para el control de estacionamientos en la ciudad de Macas.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </div>
-    </div>
-    <!--    FIRST SECTION, PRESENTATION AND HISTORY-->
+    </section>
 
-
-    <!-- FOOTER -->
-    <footer class="footer footer-big footer-color-black" data-color="black">
+    <section id="proyectos" class="section projects-section">
         <div class="container">
-            <div class="row">
-                <div class="col-md-2 col-sm-3">
-                    <div class="info add-animation-stopped animation-1">
-                        <h5 class="title">Company</h5>
-                        <nav>
-                            <ul>
-                                <li>
-                                    <a href="#">
-                                        Home
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        Find offers
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        Discover Projects
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        Our Portfolio
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        About Us
-                                    </a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
+            <div class="section-heading split-heading">
+                <div>
+                    <p id="projects-kicker" class="section-kicker">Proyectos destacados</p>
+                    <h2 id="projects-title">Software que resuelve problemas reales.</h2>
                 </div>
-                <div class="col-md-3 col-md-offset-1 col-sm-3">
-                    <div class="info add-animation-stopped animation-2">
-                        <h5 class="title"> Help and Support</h5>
-                        <nav>
-                            <ul>
-                                <li>
-                                    <a href="#">
-                                        Contact Us
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        How it works
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        Terms &amp; Conditions
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        Company Policy
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        Money Back
-                                    </a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
-                </div>
-                <div class="col-md-3 col-sm-3">
-                    <div class="info add-animation-stopped animation-3">
-                        <h5 class="title add-animation-stopped">Latest News</h5>
-                        <nav>
-                            <ul>
-                                <li>
-                                    <a href="#">
-                                        <i class="fa fa-twitter"></i> <b>Get &^% Done</b>
-                                        The best kit in the market is here, just give it a try and let us...
-                                        <hr class="hr-small">
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#">
-                                        <i class="fa fa-twitter"></i>
-                                        We've just been featured on <b> Awwwards Website</b>! Thank you everybody for...
-                                    </a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
-                </div>
-                <div class="col-md-2 col-md-offset-1 col-sm-3">
-                    <div class="info add-animation-stopped animation-4">
-                        <h5 class="title add-animation-stopped">Follow us on</h5>
-                        <nav>
-                            <ul>
-                                <li>
-                                    <a href="#" class="btn btn-social btn-facebook btn-simple">
-                                        <i class="fa fa-facebook-square"></i> Facebook
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" class="btn btn-social btn-dribbble btn-simple">
-                                        <i class="fa fa-dribbble"></i> Dribbble
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" class="btn btn-social btn-twitter btn-simple">
-                                        <i class="fa fa-twitter"></i> Twitter
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" class="btn btn-social btn-reddit btn-simple">
-                                        <i class="fa fa-google-plus-square"></i> Google+
-                                    </a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
-                </div>
+                <p id="projects-copy">Productos propios y una selección de plataformas empresariales en las que he participado desde la ingeniería de software.</p>
             </div>
-            <hr>
-            <div class="copyright">
-                © 2015 Creative Tim, made with love
+            <div class="projects-grid">
+                <article class="project-card project-featured">
+                    <div class="project-number">01</div>
+                    <div class="project-body">
+                        <p id="kipu-type" class="project-type">Producto propio · Facturación electrónica</p>
+                        <h3>KipuBooks</h3>
+                        <p id="kipu-copy">Plataforma económica para generar y autorizar documentos electrónicos ante el SRI. Actualmente soporta dos tipos de documentos y está preparada para crecer.</p>
+                        <div class="project-tags"><span>Microservicios</span><span>APIs</span><span>Cloud</span></div>
+                        <a id="kipu-link" class="project-link" href="https://kipubooks.com/" target="_blank" rel="noopener noreferrer">Visitar KipuBooks <i class="fa fa-arrow-up" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+                <article class="project-card project-dark">
+                    <div class="project-number">02</div>
+                    <div class="project-body">
+                        <p id="mibuseta-type" class="project-type">Proyecto WeConnect · Movilidad inteligente</p>
+                        <h3>MiBuseta</h3>
+                        <p id="mibuseta-copy">Plataforma web de movilidad y transporte en la que participé como parte del equipo de WeConnect.</p>
+                        <div class="project-tags"><span>REST APIs</span><span>GTFS</span><span>GeoJSON</span></div>
+                        <a id="mibuseta-link" class="project-link" href="https://www.mibuseta.net/" target="_blank" rel="noopener noreferrer">Visitar MiBuseta <i class="fa fa-arrow-up" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+                <article class="project-card project-outline">
+                    <div class="project-number">03</div>
+                    <div class="project-body">
+                        <p id="edutainment-type" class="project-type">Investigación &amp; educación</p>
+                        <h3>Plataforma Edutainment</h3>
+                        <p id="edutainment-copy">Proyecto de titulación: arquitectura de microservicios para integrar plataformas educativas inmersivas.</p>
+                        <div class="project-tags"><span>Spring Cloud</span><span>Docker</span><span>OAuth 2.0</span></div>
+                    </div>
+                </article>
+                <article class="project-card project-geo">
+                    <div class="project-number">04</div>
+                    <div class="project-body">
+                        <p id="gtfs-type" class="project-type">Proyecto WeConnect · Datos abiertos &amp; movilidad</p>
+                        <h3>GTFS para Latacunga y Esmeraldas</h3>
+                        <p id="gtfs-copy">Plataformas desplegadas para generar y publicar información de transporte público en Latacunga y Esmeraldas, con soporte para GTFS estático y en tiempo real.</p>
+                        <div class="project-tags"><span>GTFS</span><span>GTFS-RT</span><span>GeoJSON</span></div>
+                    </div>
+                </article>
+                <article class="project-card project-cedia">
+                    <div class="project-number">05</div>
+                    <div class="project-body">
+                        <p id="cedia-type" class="project-type">Producto propio · En desarrollo</p>
+                        <h3>Geoportal CEDIA</h3>
+                        <p id="cedia-copy">Geoportal GIS para analizar y prevenir la especulación de precios de terrenos en Loja, Cuenca y Quito; integra minería de datos y administración de servidores.</p>
+                        <div class="project-tags"><span>GIS</span><span>GeoJSON</span><span>Geoportal</span></div>
+                    </div>
+                </article>
+                <article class="project-card project-parking">
+                    <div class="project-number">06</div>
+                    <div class="project-body">
+                        <p id="parking-type" class="project-type">Proyecto WeConnect · Prototipo</p>
+                        <h3>Parqueate</h3>
+                        <p id="parking-copy">Prototipo de aplicación para el control de estacionamientos en la ciudad de Macas, desarrollado con el equipo de WeConnect.</p>
+                        <div class="project-tags"><span>Smart City</span><span>APIs</span><span>Cloud</span></div>
+                    </div>
+                </article>
             </div>
         </div>
-    </footer>
-    <!-- END FOOTER -->
-</div>
+    </section>
 
+    <section class="section technology-section">
+        <div class="container technology-grid">
+            <div>
+                <p id="tech-kicker" class="section-kicker">Stack tecnológico</p>
+                <h2 id="tech-title">Tecnologías con las que trabajo.</h2>
+            </div>
+            <div class="tech-groups">
+                <div><h3 id="tech-backend">Backend &amp; integración</h3><p>Java · Spring Boot · NestJS · Kotlin · Python · WSO2 · REST · SOAP</p></div>
+                <div><h3 id="tech-cloud">Cloud &amp; infraestructura</h3><p>AWS · Google Cloud · Docker · Kubernetes · Linux · WSO2</p></div>
+                <div><h3 id="tech-data">Datos &amp; geoespacial</h3><p>PostgreSQL · MySQL · SQL Server · OAuth 2.0 · GeoJSON · GTFS · GTFS-RT</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="disponibilidad" class="section availability-section">
+        <div class="container availability-grid">
+            <div>
+                <p id="availability-kicker" class="section-kicker">Disponibilidad</p>
+                <h2 id="availability-title">Abierto a conversaciones que creen valor.</h2>
+            </div>
+            <div class="availability-content">
+                <p id="availability-copy">Trabajo activamente en proyectos tecnológicos y estoy abierto a conversar sobre colaboraciones, consultoría especializada y retos donde pueda aportar desde backend, cloud, integraciones o GIS.</p>
+                <div class="availability-list">
+                    <div><i class="fa fa-code" aria-hidden="true"></i><span id="availability-one"><strong>Áreas:</strong> backend, arquitectura cloud y microservicios.</span></div>
+                    <div><i class="fa fa-globe" aria-hidden="true"></i><span id="availability-two"><strong>Modalidad:</strong> remoto, híbrido o por proyecto.</span></div>
+                    <div><i class="fa fa-map-marker" aria-hidden="true"></i><span id="availability-three"><strong>Base:</strong> Cuenca, Ecuador · colaboración internacional.</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section credentials-section">
+        <div class="container credentials-grid">
+            <div>
+                <p id="credentials-kicker" class="section-kicker">Formación</p>
+                <h2 id="credentials-title">Aprendizaje continuo, aplicado a cada solución.</h2>
+            </div>
+            <div class="credentials-list">
+                <article><span>2026</span><div><h3>AWS Certified Solutions Architect – Associate</h3><p>Amazon Web Services</p></div></article>
+                <article><span>2025</span><div><h3>Ingeniería de Sistemas</h3><p>Universidad Politécnica Salesiana</p></div></article>
+                <article><span>2023</span><div><h3>Google Cloud Computing Foundations</h3><p>Google Cloud</p></div></article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <div class="container contact-content">
+            <p id="contact-kicker" class="section-kicker">Contacto</p>
+            <h2 id="contact-title">¿Tienes un reto técnico en mente?</h2>
+            <p id="contact-copy">Conversemos sobre arquitectura, productos digitales o cómo llevar tu plataforma al siguiente nivel.</p>
+            <a class="button button-light" href="mailto:eandradep2@gmail.com">eandradep2@gmail.com <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="contact-links">
+                <a href="https://github.com/eandradep" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/edison-bladimir-andrade-prieto-928477168/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                <a href="tel:+593962738743"><i class="fa fa-phone" aria-hidden="true"></i> +593 96 273 8743</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>© <span id="year">2026</span> Edison Andrade. Backend Engineer.</p>
+        <a id="back-to-top" href="#inicio">Volver arriba <i class="fa fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+</footer>
+
+<script>
+    const translations = {
+        es: {
+            skipLink: 'Saltar al contenido', menuLabel: 'Abrir menú', navLabel: 'Navegación principal',
+            navProfile: 'Perfil', navExperience: 'Experiencia', navProjects: 'Proyectos', navContact: 'Hablemos',
+            heroStatus: 'Abierto a colaboraciones y nuevos retos', heroTitle: 'Construyo el <em>backend</em> que hace crecer productos digitales.', heroCopy: 'Backend Engineer con más de 6 años de experiencia creando APIs, microservicios e infraestructura cloud segura y escalable.', heroProjects: 'Ver proyectos <i class="fa fa-arrow-right" aria-hidden="true"></i>', heroContact: '<i class="fa fa-envelope-o" aria-hidden="true"></i> Contactarme',
+            profileKicker: 'Perfil profesional', profileTitle: 'Arquitectura robusta para ideas que necesitan llegar lejos.', profileCopyOne: 'Me especializo en diseñar y desarrollar soluciones backend para entornos empresariales: servicios distribuidos, integraciones, APIs REST/SOAP, infraestructura cloud y plataformas geoespaciales.', profileCopyTwo: 'Combino visión de producto y criterio técnico para convertir necesidades complejas en plataformas confiables, mantenibles y preparadas para escalar.', profileLink: 'Conocer mi trayectoria en LinkedIn <i class="fa fa-external-link" aria-hidden="true"></i>',
+            capabilitiesKicker: 'Qué aporto', capabilitiesTitle: 'De la arquitectura al despliegue.', capabilityOneTitle: 'Backend &amp; microservicios', capabilityOneCopy: 'Servicios desacoplados, APIs REST y arquitecturas orientadas a dominio con Java, Spring Boot, NestJS y Kotlin.', capabilityTwoTitle: 'Cloud &amp; DevOps', capabilityTwoCopy: 'Infraestructura en AWS y Google Cloud, contenedores Docker, despliegues y operación de entornos Linux.', capabilityThreeTitle: 'Integraciones críticas', capabilityThreeCopy: 'Conexión de plataformas empresariales, autenticación OAuth 2.0, WSO2 y automatización de procesos.', capabilityFourTitle: 'GIS &amp; movilidad', capabilityFourCopy: 'Plataformas geoespaciales con GeoJSON, datos GTFS y soluciones orientadas al monitoreo de transporte.',
+            experienceKicker: 'Experiencia', experienceTitle: 'Trayectoria construyendo soluciones de alto impacto.', experienceCopy: 'Experiencia técnica y liderazgo para transformar operaciones de negocio en productos digitales escalables.', krugerDate: '2023 — Actualidad', krugerLocation: '· Remoto', krugerRole: 'Software Developer / Technical Lead', krugerCopy: 'Desarrollo de integraciones empresariales y plataformas basadas en microservicios. Liderazgo técnico para Rimutee ATS y trabajo activo en soluciones para Corporación Favorita, Amdocs, el core de Kruger y Nespresso.', krugerDetailOne: 'Backend con NestJS y Spring Boot; desarrollo full stack con Java y Angular para proyectos de Nespresso.', krugerDetailTwo: 'Participación en proyectos para Corporación Favorita, Amdocs y el core de Kruger basado en NestJS.', krugerDetailThree: 'Integraciones corporativas con WSO2 Micro Integrator y consumo de servicios REST y SOAP.',
+            weconnectLocation: '· Ecuador', weconnectRole: 'Backend Developer &amp; Cloud Infrastructure Engineer', weconnectCopy: 'Diseño y operación de servicios cloud, bases de datos y plataformas de movilidad, geolocalización y facturación electrónica.', weconnectDetailOne: 'Administración de GCP, AWS, servidores Linux y bases de datos PostgreSQL, MySQL y SQL Server.', weconnectDetailTwo: 'Participación en MiBuseta, plataformas GTFS/GTFS Realtime y soluciones GIS basadas en GeoJSON.', weconnectDetailThree: 'Diseño y despliegue de plataformas GTFS para las ciudades de Latacunga y Esmeraldas.', weconnectDetailFour: 'Prototipo Parqueate para el control de estacionamientos en la ciudad de Macas.',
+            projectsKicker: 'Proyectos destacados', projectsTitle: 'Software que resuelve problemas reales.', projectsCopy: 'Productos propios y una selección de plataformas empresariales en las que he participado desde la ingeniería de software.', kipuType: 'Producto propio · Facturación electrónica', kipuCopy: 'Plataforma económica para generar y autorizar documentos electrónicos ante el SRI. Actualmente soporta dos tipos de documentos y está preparada para crecer.', kipuLink: 'Visitar KipuBooks <i class="fa fa-arrow-up" aria-hidden="true"></i>', mibusetaType: 'Proyecto WeConnect · Movilidad inteligente', mibusetaCopy: 'Plataforma web de movilidad y transporte en la que participé como parte del equipo de WeConnect.', mibusetaLink: 'Visitar MiBuseta <i class="fa fa-arrow-up" aria-hidden="true"></i>', edutainmentType: 'Investigación &amp; educación', edutainmentCopy: 'Proyecto de titulación: arquitectura de microservicios para integrar plataformas educativas inmersivas.', gtfsType: 'Proyecto WeConnect · Datos abiertos &amp; movilidad', gtfsCopy: 'Plataformas desplegadas para generar y publicar información de transporte público en Latacunga y Esmeraldas, con soporte para GTFS estático y en tiempo real.', cediaType: 'Producto propio · En desarrollo', cediaCopy: 'Geoportal GIS para analizar y prevenir la especulación de precios de terrenos en Loja, Cuenca y Quito; integra minería de datos y administración de servidores.', parkingType: 'Proyecto WeConnect · Prototipo', parkingCopy: 'Prototipo de aplicación para el control de estacionamientos en la ciudad de Macas, desarrollado con el equipo de WeConnect.',
+            techKicker: 'Stack tecnológico', techTitle: 'Tecnologías con las que trabajo.', techBackend: 'Backend &amp; integración', techCloud: 'Cloud &amp; infraestructura', techData: 'Datos &amp; geoespacial', availabilityKicker: 'Disponibilidad', availabilityTitle: 'Abierto a conversaciones que creen valor.', availabilityCopy: 'Trabajo activamente en proyectos tecnológicos y estoy abierto a conversar sobre colaboraciones, consultoría especializada y retos donde pueda aportar desde backend, cloud, integraciones o GIS.', availabilityOne: '<strong>Áreas:</strong> backend, arquitectura cloud y microservicios.', availabilityTwo: '<strong>Modalidad:</strong> remoto, híbrido o por proyecto.', availabilityThree: '<strong>Base:</strong> Cuenca, Ecuador · colaboración internacional.', credentialsKicker: 'Formación', credentialsTitle: 'Aprendizaje continuo, aplicado a cada solución.', contactKicker: 'Contacto', contactTitle: '¿Tienes un reto técnico en mente?', contactCopy: 'Conversemos sobre arquitectura, productos digitales o cómo llevar tu plataforma al siguiente nivel.', backToTop: 'Volver arriba <i class="fa fa-arrow-up" aria-hidden="true"></i>'
+        },
+        en: {
+            skipLink: 'Skip to content', menuLabel: 'Open menu', navLabel: 'Main navigation',
+            navProfile: 'Profile', navExperience: 'Experience', navProjects: 'Projects', navContact: 'Let’s talk',
+            heroStatus: 'Open to collaborations and new challenges', heroTitle: 'I build the <em>backend</em> that helps digital products grow.', heroCopy: 'Backend Engineer with over 6 years of experience building APIs, microservices, and secure, scalable cloud infrastructure.', heroProjects: 'View projects <i class="fa fa-arrow-right" aria-hidden="true"></i>', heroContact: '<i class="fa fa-envelope-o" aria-hidden="true"></i> Contact me',
+            profileKicker: 'Professional profile', profileTitle: 'Reliable architecture for ideas that need to go further.', profileCopyOne: 'I design and develop backend solutions for enterprise environments: distributed services, integrations, REST/SOAP APIs, cloud infrastructure, and geospatial platforms.', profileCopyTwo: 'I combine product vision and technical judgment to turn complex needs into reliable, maintainable, and scalable platforms.', profileLink: 'Explore my experience on LinkedIn <i class="fa fa-external-link" aria-hidden="true"></i>',
+            capabilitiesKicker: 'What I bring', capabilitiesTitle: 'From architecture to deployment.', capabilityOneTitle: 'Backend &amp; microservices', capabilityOneCopy: 'Decoupled services, REST APIs, and domain-driven architectures with Java, Spring Boot, NestJS, and Kotlin.', capabilityTwoTitle: 'Cloud &amp; DevOps', capabilityTwoCopy: 'AWS and Google Cloud infrastructure, Docker containers, deployments, and Linux environment operations.', capabilityThreeTitle: 'Critical integrations', capabilityThreeCopy: 'Enterprise platform integration, OAuth 2.0 authentication, WSO2, and process automation.', capabilityFourTitle: 'GIS &amp; mobility', capabilityFourCopy: 'Geospatial platforms with GeoJSON, GTFS data, and solutions for transportation monitoring.',
+            experienceKicker: 'Experience', experienceTitle: 'A track record of building high-impact solutions.', experienceCopy: 'Technical expertise and leadership to turn business operations into scalable digital products.', krugerDate: '2023 — Present', krugerLocation: '· Remote', krugerRole: 'Software Developer / Technical Lead', krugerCopy: 'Enterprise integrations and microservice-based platforms. Technical leadership for Rimutee ATS and active work on solutions for Corporación Favorita, Amdocs, Kruger’s NestJS core, and Nespresso.', krugerDetailOne: 'Backend with NestJS and Spring Boot; full-stack development with Java and Angular for Nespresso projects.', krugerDetailTwo: 'Contributions to projects for Corporación Favorita, Amdocs, and Kruger’s NestJS-based core.', krugerDetailThree: 'Enterprise integrations with WSO2 Micro Integrator and REST/SOAP service consumption.',
+            weconnectLocation: '· Ecuador', weconnectRole: 'Backend Developer &amp; Cloud Infrastructure Engineer', weconnectCopy: 'Design and operation of cloud services, databases, and mobility, geolocation, and electronic invoicing platforms.', weconnectDetailOne: 'Administration of GCP, AWS, Linux servers, and PostgreSQL, MySQL, and SQL Server databases.', weconnectDetailTwo: 'Contributions to MiBuseta, GTFS/GTFS Realtime platforms, and GeoJSON-based GIS solutions.', weconnectDetailThree: 'Design and deployment of GTFS platforms for the cities of Latacunga and Esmeraldas.', weconnectDetailFour: 'Parqueate prototype for parking control in the city of Macas.',
+            projectsKicker: 'Featured projects', projectsTitle: 'Software that solves real problems.', projectsCopy: 'My own products and a selection of enterprise platforms I have contributed to as a software engineer.', kipuType: 'Own product · Electronic invoicing', kipuCopy: 'An affordable platform to generate and authorize electronic documents with Ecuador’s SRI. It currently supports two document types and is built to grow.', kipuLink: 'Visit KipuBooks <i class="fa fa-arrow-up" aria-hidden="true"></i>', mibusetaType: 'WeConnect project · Smart mobility', mibusetaCopy: 'A mobility and transportation web platform I contributed to as part of the WeConnect team.', mibusetaLink: 'Visit MiBuseta <i class="fa fa-arrow-up" aria-hidden="true"></i>', edutainmentType: 'Research &amp; education', edutainmentCopy: 'Bachelor’s thesis: a microservices architecture for integrating immersive educational platforms.', gtfsType: 'WeConnect project · Open data &amp; mobility', gtfsCopy: 'Deployed platforms for generating and publishing public transportation data in Latacunga and Esmeraldas, supporting static and real-time GTFS.', cediaType: 'Own product · In development', cediaCopy: 'A GIS geoportal to analyze and help prevent land-price speculation in Loja, Cuenca, and Quito; it combines data mining and server administration.', parkingType: 'WeConnect project · Prototype', parkingCopy: 'A parking-control application prototype for the city of Macas, developed with the WeConnect team.',
+            techKicker: 'Technology stack', techTitle: 'Technologies I work with.', techBackend: 'Backend &amp; integration', techCloud: 'Cloud &amp; infrastructure', techData: 'Data &amp; geospatial', availabilityKicker: 'Availability', availabilityTitle: 'Open to conversations that create value.', availabilityCopy: 'I actively work on technology projects and am open to discussing collaborations, specialized consulting, and challenges where I can contribute in backend, cloud, integrations, or GIS.', availabilityOne: '<strong>Focus:</strong> backend, cloud architecture, and microservices.', availabilityTwo: '<strong>Engagement:</strong> remote, hybrid, or project-based.', availabilityThree: '<strong>Based in:</strong> Cuenca, Ecuador · international collaboration.', credentialsKicker: 'Education', credentialsTitle: 'Continuous learning, applied to every solution.', contactKicker: 'Contact', contactTitle: 'Do you have a technical challenge in mind?', contactCopy: 'Let’s talk about architecture, digital products, or taking your platform to the next level.', backToTop: 'Back to top <i class="fa fa-arrow-up" aria-hidden="true"></i>'
+        }
+    };
+
+    const translationBindings = {
+        skipLink: 'skip-link', menuLabel: 'menu-label', navProfile: 'nav-profile', navExperience: 'nav-experience', navProjects: 'nav-projects', navContact: 'nav-contact', heroStatus: 'hero-status', heroTitle: 'hero-title', heroCopy: 'hero-copy', heroProjects: 'hero-projects', heroContact: 'hero-contact', profileKicker: 'profile-kicker', profileTitle: 'profile-title', profileCopyOne: 'profile-copy-one', profileCopyTwo: 'profile-copy-two', profileLink: 'profile-link', capabilitiesKicker: 'capabilities-kicker', capabilitiesTitle: 'capabilities-title', capabilityOneTitle: 'capability-one-title', capabilityOneCopy: 'capability-one-copy', capabilityTwoTitle: 'capability-two-title', capabilityTwoCopy: 'capability-two-copy', capabilityThreeTitle: 'capability-three-title', capabilityThreeCopy: 'capability-three-copy', capabilityFourTitle: 'capability-four-title', capabilityFourCopy: 'capability-four-copy', experienceKicker: 'experience-kicker', experienceTitle: 'experience-title', experienceCopy: 'experience-copy', krugerDate: 'kruger-date', krugerLocation: 'kruger-location', krugerRole: 'kruger-role', krugerCopy: 'kruger-copy', krugerDetailOne: 'kruger-detail-one', krugerDetailTwo: 'kruger-detail-two', krugerDetailThree: 'kruger-detail-three', weconnectLocation: 'weconnect-location', weconnectRole: 'weconnect-role', weconnectCopy: 'weconnect-copy', weconnectDetailOne: 'weconnect-detail-one', weconnectDetailTwo: 'weconnect-detail-two', weconnectDetailThree: 'weconnect-detail-three', weconnectDetailFour: 'weconnect-detail-four', projectsKicker: 'projects-kicker', projectsTitle: 'projects-title', projectsCopy: 'projects-copy', kipuType: 'kipu-type', kipuCopy: 'kipu-copy', kipuLink: 'kipu-link', mibusetaType: 'mibuseta-type', mibusetaCopy: 'mibuseta-copy', mibusetaLink: 'mibuseta-link', edutainmentType: 'edutainment-type', edutainmentCopy: 'edutainment-copy', gtfsType: 'gtfs-type', gtfsCopy: 'gtfs-copy', cediaType: 'cedia-type', cediaCopy: 'cedia-copy', parkingType: 'parking-type', parkingCopy: 'parking-copy', techKicker: 'tech-kicker', techTitle: 'tech-title', techBackend: 'tech-backend', techCloud: 'tech-cloud', techData: 'tech-data', availabilityKicker: 'availability-kicker', availabilityTitle: 'availability-title', availabilityCopy: 'availability-copy', availabilityOne: 'availability-one', availabilityTwo: 'availability-two', availabilityThree: 'availability-three', credentialsKicker: 'credentials-kicker', credentialsTitle: 'credentials-title', contactKicker: 'contact-kicker', contactTitle: 'contact-title', contactCopy: 'contact-copy', backToTop: 'back-to-top'
+    };
+
+    function setLanguage(language) {
+        const copy = translations[language];
+        Object.entries(translationBindings).forEach(([key, id]) => {
+            document.getElementById(id).innerHTML = copy[key];
+        });
+        document.documentElement.lang = language;
+        document.querySelector('.main-nav').setAttribute('aria-label', copy.navLabel);
+        document.querySelector('.language-switcher').setAttribute('aria-label', language === 'es' ? 'Selector de idioma' : 'Language selector');
+        document.querySelectorAll('[data-language]').forEach((button) => {
+            const active = button.dataset.language === language;
+            button.classList.toggle('is-active', active);
+            button.setAttribute('aria-pressed', active);
+        });
+        try { localStorage.setItem('portfolio-language', language); } catch (error) { /* Storage may be unavailable for local files. */ }
+    }
+
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open);
+    });
+    nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+    }));
+    document.querySelectorAll('[data-language]').forEach((button) => button.addEventListener('click', () => setLanguage(button.dataset.language)));
+    try { setLanguage(localStorage.getItem('portfolio-language') || 'es'); } catch (error) { setLanguage('es'); }
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
-<!--   core js files    -->
-<script src="assets/js/jquery-1.11.2.min.js" type="text/javascript"></script>
-<script src="assets/js/bootstrap.js" type="text/javascript"></script>
-
-<!--   file for adding vertical points where we activate the elements' animation   -->
-<script type="text/javascript" src="assets/js/jquery.waypoints.min.js"></script>
-
-<!--  js library for devices recognition -->
-<script type="text/javascript" src="assets/js/modernizr.js"></script>
-
-<!--   file where we handle all the script from the Rubik page   -->
-<script type="text/javascript" src="assets/js/rubick.js"></script>
-
-
 </html>
